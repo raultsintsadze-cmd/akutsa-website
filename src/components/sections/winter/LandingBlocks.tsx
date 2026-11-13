@@ -114,7 +114,8 @@ export async function WinterToursList({ locale, title }: { locale: Locale; title
       <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {tours.map((tour) => (
           <li key={tour.slug} className="rounded-card bg-white shadow-sm overflow-hidden flex flex-col">
-            <Link href={`/tours/${tour.slug}`} className="relative block h-40 bg-forest/10">
+            {/* Duplicate of the title link: hidden from keyboard and screen readers. */}
+            <Link href={`/tours/${tour.slug}`} tabIndex={-1} aria-hidden className="relative block h-40 bg-forest/10">
               {tour.image && <Image src={tour.image} alt={tour.name[locale]} fill sizes="(max-width: 640px) 100vw, 320px" className="object-cover" />}
             </Link>
             <div className="p-5 flex flex-col flex-1">
