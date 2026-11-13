@@ -36,7 +36,11 @@ export async function generateMetadata({ params: { locale, slug } }: { params: {
 }
 
 export default async function TourPage({ params: { locale, slug } }: { params: { locale: Locale; slug: string } }) {
-  const [t, tours] = await Promise.all([getTranslations({ locale, namespace: 'tours' }), getTours()]);
+  const [t, tNav, tours] = await Promise.all([
+    getTranslations({ locale, namespace: 'tours' }),
+    getTranslations({ locale, namespace: 'nav' }),
+    getTours()
+  ]);
   const tour = tours.find((x) => x.slug === slug);
   if (!tour) notFound();
 
@@ -118,6 +122,15 @@ export default async function TourPage({ params: { locale, slug } }: { params: {
               </div>
             </div>
           </article>
+          <div className="mt-6 rounded-2xl bg-forest text-cream p-6 md:p-8 text-center">
+            <p className="font-serif text-xl font-semibold">{tNav('planTripTitle')}</p>
+            <Link
+              href={{ pathname: '/plan', query: { tour: tour.slug } }}
+              className="mt-4 inline-flex items-center min-h-12 px-7 rounded-full bg-gold text-ink font-semibold hover:bg-gold/90"
+            >
+              {tNav('planTrip')}
+            </Link>
+          </div>
         </div>
       </Section>
       <TripDrawer />

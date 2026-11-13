@@ -19,6 +19,7 @@ import DesktopOnly from '@/components/ui/DesktopOnly';
 import { StayCards, WhyAkutsa, ToursCarousel, ContactMap } from '@/components/sections/home/HomeSections';
 import { RtveliPromoStrip } from '@/components/sections/RtveliPromo';
 import { isPromoActive } from '@/lib/rtveli-promo';
+import SeasonBanner from '@/components/sections/winter/SeasonBanner';
 
 // Re-render at least every 10 minutes so the Rtveli promo strip appears/disappears on time.
 export const revalidate = 600;
@@ -80,10 +81,12 @@ export default function HomePage({ params: { locale } }: { params: { locale: Loc
   const tMeta = useTranslations('meta');
   const tExp = useTranslations('experiences');
   const tStats = useTranslations('stats');
+  const tNav = useTranslations('nav');
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Hotel',
+    // Lodging plus local tours: one entity, several types.
+    '@type': ['Hotel', 'LocalBusiness', 'TravelAgency'],
     // Referenced as `publisher` by blog posts' BlogPosting schema.
     '@id': `${SITE_URL}/#lodging`,
     url: SITE_URL,
@@ -97,7 +100,8 @@ export default function HomePage({ params: { locale } }: { params: { locale: Loc
       addressCountry: 'GE'
     },
     image: GUESTHOUSE_SHARED_IMAGES.terrace,
-    priceRange: '90-150 GEL'
+    priceRange: '90-150 GEL',
+    areaServed: ['Adjara', 'Keda', 'Khulo', 'Goderdzi', 'Batumi'].map((name) => ({ '@type': 'Place', name }))
   };
 
   return (
@@ -124,6 +128,12 @@ export default function HomePage({ params: { locale } }: { params: { locale: Loc
             >
               {t('ctaBook')}
             </Link>
+            <Link
+              href="/plan"
+              className="inline-flex items-center justify-center min-h-12 px-7 rounded-pill bg-cream text-forest font-semibold hover:bg-cream/90 transition-colors"
+            >
+              {tNav('planTrip')}
+            </Link>
             <a
               href={WHATSAPP_URL}
               target="_blank"
@@ -138,6 +148,8 @@ export default function HomePage({ params: { locale } }: { params: { locale: Loc
           </div>
         </FadeIn>
       </HeroParallax>
+
+      <SeasonBanner locale={locale} />
 
       <DesktopOnly>
         <WeatherCurrencyWidget locale={locale} />

@@ -8,7 +8,7 @@ import { getTours } from '@/lib/tours/catalog';
 export const revalidate = 1800;
 
 // Bump when static page content changes meaningfully (new Date() would claim daily changes).
-const STATIC_LAST_MODIFIED = new Date('2026-09-30');
+const STATIC_LAST_MODIFIED = new Date('2026-11-13');
 
 const paths = [
   '',
@@ -28,7 +28,13 @@ const paths = [
   '/tours/plan',
   '/rtveli',
   '/house-rules',
-  '/yoga-retreat'
+  '/yoga-retreat',
+  '/plan',
+  '/winter',
+  '/goderdzi',
+  '/whole-house',
+  '/new-year',
+  '/partners'
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

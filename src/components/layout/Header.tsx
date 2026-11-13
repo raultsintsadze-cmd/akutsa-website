@@ -53,6 +53,13 @@ export default function Header() {
     { href: '/yoga-retreat', label: t('yogaRetreat') }
   ];
 
+  const winterDropdown: DropdownItem[] = [
+    { href: '/winter', label: t('winterHub') },
+    { href: '/goderdzi', label: t('goderdzi') },
+    { href: '/new-year', label: t('newYear') },
+    { href: '/whole-house', label: t('wholeHouse') }
+  ];
+
   const exploreDropdown: DropdownItem[] = [
     { href: '/gallery', label: t('exploreGallery') },
     { href: '/attractions', label: t('attractions') }
@@ -83,6 +90,10 @@ export default function Header() {
           <DesktopNavDropdown label={t('stay')} items={stayDropdown} wide />
           <Link href="/tours" className={linkClass}>
             {t('tours')}
+          </Link>
+          <DesktopNavDropdown label={t('winter')} items={winterDropdown} />
+          <Link href="/plan" className={linkClass}>
+            {t('planTrip')}
           </Link>
           <DesktopNavDropdown label={t('services')} items={servicesDropdown} />
           <DesktopNavDropdown label={t('explore')} items={exploreDropdown} />
@@ -136,6 +147,10 @@ export default function Header() {
               <div className="py-2.5"><MobileNavDropdown label={t('stay')} items={stayDropdown} onNavigate={() => setOpen(false)} /></div>
               <Link href="/tours" onClick={() => setOpen(false)} className={clsx(linkClass, 'flex items-center min-h-14')}>
                 {t('tours')}
+              </Link>
+              <div className="py-2.5"><MobileNavDropdown label={t('winter')} items={winterDropdown} onNavigate={() => setOpen(false)} /></div>
+              <Link href="/plan" onClick={() => setOpen(false)} className={clsx(linkClass, 'flex items-center min-h-14 font-semibold')}>
+                {t('planTrip')}
               </Link>
               <div className="py-2.5"><MobileNavDropdown label={t('services')} items={servicesDropdown} onNavigate={() => setOpen(false)} /></div>
               <div className="py-2.5"><MobileNavDropdown label={t('explore')} items={exploreDropdown} onNavigate={() => setOpen(false)} /></div>

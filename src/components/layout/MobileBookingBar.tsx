@@ -50,6 +50,13 @@ export default function MobileBookingBar() {
       {more && (
         <div className="absolute bottom-full right-2 mb-2 rounded-card bg-cream shadow-xl border border-forest/10 py-1">
           <Link
+            href="/plan"
+            onClick={() => setMore(false)}
+            className="flex items-center gap-2 min-h-11 px-4 text-sm font-semibold text-forest"
+          >
+            🗺 {t('planTrip')}
+          </Link>
+          <Link
             href="/tour-planner"
             onClick={() => setMore(false)}
             className="flex items-center gap-2 min-h-11 px-4 text-sm font-medium text-forest"

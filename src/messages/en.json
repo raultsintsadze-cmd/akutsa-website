@@ -26,7 +26,15 @@
     "checkAvailability": "Check availability / Book",
     "book": "Book",
     "houseRules": "House rules",
-    "yogaRetreat": "Yoga retreat"
+    "yogaRetreat": "Yoga retreat",
+    "winter": "Winter",
+    "winterHub": "Winter in Adjara",
+    "goderdzi": "Goderdzi ski resort",
+    "newYear": "New Year",
+    "wholeHouse": "Whole house (up to 12)",
+    "planTrip": "Plan a trip",
+    "planTripTitle": "Want to combine this with other activities and a stay?",
+    "partners": "Partners"
   },
   "footer": {
     "tagline": "Family hospitality in the heart of Adjara's mountains.",
@@ -804,5 +812,362 @@
     "servicesTitle": "Yoga retreats at Akutsa",
     "servicesText": "For yoga teachers: a terrace with mountain views, accommodation, meals and transfers for your group.",
     "servicesLink": "Learn more"
+  },
+  "plan": {
+    "metaTitle": "Plan your trip to Mountain Adjara — Goderdzi, Akutsa, Batumi | Akutsa",
+    "metaDescription": "Tell us where, what and when: Goderdzi ski resort, winter jeep tours, sledding, a whole house for your group near Batumi. We reply on Telegram or WhatsApp.",
+    "keywords": "plan a trip Adjara, Goderdzi from Batumi, winter tours Georgia, rent a house for a group near Batumi",
+    "crumb": "Plan a trip",
+    "title": "Plan your trip",
+    "subtitle": "Six short steps. We put together a plan and reply on the channel you prefer.",
+    "progressLabel": "Steps",
+    "stepOf": "Step {step} of {total}",
+    "step_where": "Where",
+    "step_what": "What",
+    "step_when": "When",
+    "step_who": "Who",
+    "step_transport": "Transport",
+    "step_contact": "Contact",
+    "step_summary": "Summary",
+    "title_where": "Where would you like to go?",
+    "title_what": "What would you like to do?",
+    "title_when": "When?",
+    "title_who": "Who is coming?",
+    "title_transport": "Transport and stay",
+    "title_contact": "How do we reach you?",
+    "title_summary": "Check your request",
+    "where_goderdzi": "Goderdzi ski resort",
+    "where_akutsa-keda": "Akutsa & Keda area",
+    "where_mountain-adjara": "Mountain Adjara (Khulo, Shuakhevi)",
+    "where_batumi": "Batumi pickup / day trip",
+    "where_not-sure": "Not sure yet",
+    "priceOnRequest": "Price on request",
+    "pricePerPerson": "{price} GEL per person",
+    "pricePerGroup": "{price} GEL per group",
+    "noActivities": "No activities are listed for this month yet — describe what you would like below.",
+    "otherLabel": "Something else?",
+    "whenHint": "Pick a start and end date, or only a start date for a single day.",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "flexible": "My dates are flexible",
+    "adults": "Adults",
+    "children": "Children",
+    "bigGroupNote": "More than 12 guests: the whole house sleeps up to 12. Send the request anyway — we will suggest options for a larger group.",
+    "transportLabel": "Transport",
+    "transport_batumi-pickup": "Pickup from Batumi",
+    "transport_airport-pickup": "Pickup from Kutaisi / Tbilisi airport",
+    "transport_own-car": "Own car",
+    "transport_jeep-transfer": "Jeep transfer by Akutsa (winter)",
+    "transport_jeep-wrangler": "Jeep Wrangler (up to 4 guests)",
+    "transport_delica": "Mitsubishi Delica (6–7 guests)",
+    "stayLabel": "Accommodation",
+    "stay_none": "Not needed",
+    "stay_rooms": "Rooms",
+    "stay_whole-house": "Whole house",
+    "nights": "Nights",
+    "nightsCount": "{count, plural, one {# night} other {# nights}}",
+    "guestsSummary": "{adults} adults, {children} children",
+    "name": "Name",
+    "phone": "Phone",
+    "channel": "Preferred channel",
+    "channel_telegram": "Telegram",
+    "channel_whatsapp": "WhatsApp",
+    "channel_phone": "Phone",
+    "channel_email": "Email",
+    "handle": "Username or email (optional)",
+    "language": "Language for our reply",
+    "language_ka": "ქართული",
+    "language_en": "English",
+    "language_ru": "Русский",
+    "comments": "Comments",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "thanksTitle": "Thank you! Your request is on its way",
+    "thanksText": "We will reply soon on the channel you chose. If it is urgent, write to us right away:",
+    "errorSend": "Something went wrong. Please try again or write to us on WhatsApp or Telegram.",
+    "errorRate": "Too many requests from this device. Please try again later or write to us on WhatsApp or Telegram.",
+    "error_endDate": "The end date must be after the start date.",
+    "error_name": "Please enter your name.",
+    "error_phone": "Please enter a phone number, e.g. +995 5XX XX XX XX."
+  },
+  "winterPages": {
+    "winterCrumb": "Winter",
+    "activitiesTitle": "Winter activities",
+    "faqTitle": "Frequently asked questions",
+    "houseRulesLink": "House rules",
+    "priceOnRequest": "Price on request",
+    "addToPlan": "Add to my plan →",
+    "bannerLabel": "Season",
+    "bannerNewYearTitle": "New Year in the mountains & winter in Adjara",
+    "bannerNewYearText": "The whole house for up to 12 guests, 25 Dec – 15 Jan. Jeep tours, sledding and Goderdzi ski days.",
+    "bannerNewYearCta": "New Year",
+    "bannerWinterTitle": "Winter in Mountain Adjara",
+    "bannerWinterText": "Jeep tours, sledding, snow hikes and Goderdzi ski days — with a warm house to come back to.",
+    "bannerWinterCta": "Winter"
+  },
+  "winter": {
+    "metaTitle": "Winter in Mountain Adjara — jeep tours, sledding, Goderdzi | Akutsa",
+    "metaDescription": "Winter jeep tours in Adjara, sledding, snow hikes and Goderdzi ski days. Akutsa is {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi. Home food, wine and a warm house.",
+    "keywords": "winter in Adjara, Goderdzi ski resort, winter jeep tour Adjara, sledding Georgia, New Year in Georgia mountains",
+    "crumb": "Winter",
+    "title": "Winter in Mountain Adjara",
+    "intro": "Snowy villages, jeep tracks through the forest and a warm house with home food and wine. Akutsa is {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi ski resort.",
+    "heroCta": "Plan a winter trip",
+    "heroCta2": "All tours",
+    "sections": [
+      {
+        "title": "Winter jeep tours",
+        "text": "In winter we bring guests up by our own 4x4 jeeps and take them along snowy mountain roads. Price on request."
+      },
+      {
+        "title": "Sledding and snow hikes",
+        "text": "Sledding near the house and snow hikes around Akutsa for families and groups. Price on request."
+      },
+      {
+        "title": "Goderdzi ski days",
+        "text": "Goderdzi ski resort is {goderdziKm} km from Akutsa: ski by day, come back to a warm house and dinner in the evening."
+      },
+      {
+        "title": "Cosy stays and New Year",
+        "text": "Home food and wine by the fire. For groups — the whole house for up to {maxGuests} guests; for the holidays — New Year in the mountains."
+      }
+    ],
+    "ctaTitle": "Tell us what you would like to do",
+    "ctaText": "Choose activities, dates and transport — we will put the plan together."
+  },
+  "goderdzi": {
+    "metaTitle": "Goderdzi ski resort — stay in Akutsa, {batumiKm} km from Batumi | Akutsa",
+    "metaDescription": "Goderdzi from Batumi: stay in Akutsa, {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi ski resort — a convenient stop on the way. Winter jeep transfer on request.",
+    "keywords": "Goderdzi ski resort, Goderdzi from Batumi, how to get to Goderdzi, stay near Goderdzi, house in the mountains of Adjara",
+    "crumb": "Goderdzi",
+    "title": "Goderdzi ski resort — stay in Akutsa",
+    "intro": "Akutsa is {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi ski resort — a convenient stop on the way. Ski by day, a warm house and dinner in the evening.",
+    "heroCta": "Plan a Goderdzi trip",
+    "heroCta2": "Whole house for a group",
+    "sections": [
+      {
+        "title": "On the way from Batumi",
+        "text": "Batumi → Akutsa is {batumiKm} km; Akutsa → Goderdzi is {goderdziKm} km. Stop in the village instead of doing the whole road at once."
+      },
+      {
+        "title": "Our winter jeep transfer",
+        "text": "In winter we bring guests up by our own 4x4 jeeps: Jeep Wrangler for up to {wranglerGuests} guests, Mitsubishi Delica for {delicaGuests} guests. Price on request."
+      },
+      {
+        "title": "Ski day + warm house",
+        "text": "Spend the day on the slopes of Goderdzi, then come back to Akutsa for home food, wine and a quiet night in the mountains."
+      },
+      {
+        "title": "For groups",
+        "text": "Rent the whole house — house, cottage and camper — for up to {maxGuests} guests."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How far is Akutsa from Batumi and from Goderdzi?",
+        "a": "Akutsa is {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi ski resort — a convenient stop on the way."
+      },
+      {
+        "q": "How do we get to Akutsa in winter?",
+        "a": "In winter we bring guests up by our own 4x4 jeeps (Jeep Wrangler for up to {wranglerGuests} guests, Mitsubishi Delica for {delicaGuests}). The jeep transfer is an extra service, price on request."
+      },
+      {
+        "q": "How many guests can stay?",
+        "a": "The whole house — house, cottage and camper — sleeps up to {maxGuests} guests: {houseGuests} in the house and cottage and {camperGuests} in the camper."
+      },
+      {
+        "q": "What is included in the whole-house price?",
+        "a": "{price} GEL per night on regular days and {newYearPrice} GEL per night from 25 Dec to 15 Jan, camper included. The jeep transfer and the New Year feast (supra) are not included."
+      },
+      {
+        "q": "Are ski days and other winter activities included?",
+        "a": "No. Goderdzi ski days, winter jeep tours, sledding, snow hikes and snowmobiles are booked separately, price on request."
+      },
+      {
+        "q": "How do I book?",
+        "a": "Use the “Plan a trip” form or write to us on Telegram or WhatsApp."
+      },
+      {
+        "q": "Can we bring pets? What are the house rules?",
+        "a": "Please read our house rules (link below) and ask us before you book."
+      }
+    ],
+    "ctaTitle": "Planning Goderdzi?",
+    "ctaText": "Tell us your dates and group — we will suggest the transfer and the stay."
+  },
+  "wholeHouse": {
+    "metaTitle": "Rent the whole house for your group near Batumi — up to 12 guests | Akutsa",
+    "metaDescription": "Rent a house for a group near Batumi: house, cottage and camper for up to 12 guests, {price} GEL per night ({newYearPrice} GEL in the New Year period). {batumiKm} km from Batumi.",
+    "keywords": "rent a house for a group near Batumi, whole house rental Adjara, house in the mountains of Adjara, company retreat Georgia",
+    "crumb": "Whole house",
+    "title": "Rent the whole house for your group (up to 12 guests)",
+    "intro": "House, cottage and camper together — the whole place is yours. {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi.",
+    "heroCta": "Request the whole house",
+    "heroCta2": "New Year",
+    "pricesTitle": "Prices",
+    "priceRegular": "Regular days",
+    "priceNewYear": "New Year period (25 Dec – 15 Jan)",
+    "perNight": "night",
+    "priceNote": "The camper is included. Up to {maxGuests} guests: {houseGuests} in the house and cottage, {camperGuests} in the camper.",
+    "includedTitle": "What’s included",
+    "included": [
+      "Guest house",
+      "Cottage",
+      "Camper",
+      "Gazebo",
+      "Terrace",
+      "Yard",
+      "Kitchen",
+      "Mountain views"
+    ],
+    "audienceTitle": "Who it’s for",
+    "audience": [
+      "Friends",
+      "Families",
+      "Company retreats",
+      "Yoga groups",
+      "Birthdays",
+      "Photo shoots"
+    ],
+    "faq": [
+      {
+        "q": "How many guests fit?",
+        "a": "Up to {maxGuests} guests: {houseGuests} in the house and cottage and {camperGuests} in the camper."
+      },
+      {
+        "q": "How much does the whole house cost?",
+        "a": "{price} GEL per night on regular days and {newYearPrice} GEL per night from 25 Dec to 15 Jan inclusive. The camper is included."
+      },
+      {
+        "q": "What is included in the price?",
+        "a": "The guest house, cottage, camper, gazebo, terrace, yard and kitchen. The New Year feast (supra), the jeep transfer and tours are not included."
+      },
+      {
+        "q": "How far is it from Batumi and Goderdzi?",
+        "a": "Akutsa is {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi ski resort — a convenient stop on the way."
+      },
+      {
+        "q": "How do we get there in winter?",
+        "a": "In winter we bring guests up by our own 4x4 jeeps. The jeep transfer is an extra service, price on request."
+      },
+      {
+        "q": "How do I book?",
+        "a": "Use the “Plan a trip” form or write to us on Telegram or WhatsApp."
+      },
+      {
+        "q": "Are pets allowed? What are the house rules?",
+        "a": "Please read our house rules (link below) and ask us before you book."
+      }
+    ],
+    "ctaTitle": "The whole house for your group",
+    "ctaText": "Tell us your dates and how many guests are coming."
+  },
+  "newYear": {
+    "metaTitle": "New Year in the mountains of Adjara (25 Dec – 15 Jan) | Akutsa",
+    "metaDescription": "New Year in Georgia mountains: the whole house for up to 12 guests at {newYearPrice} GEL per night, 25 Dec – 15 Jan. {batumiKm} km from Batumi. Winter tours on request.",
+    "keywords": "New Year in Georgia mountains, New Year house near Batumi, New Year in Adjara, rent a house for New Year",
+    "crumb": "New Year",
+    "title": "New Year in the mountains of Adjara (25 Dec – 15 Jan)",
+    "intro": "Celebrate in a mountain village {batumiKm} km from Batumi: the whole house for up to {maxGuests} guests, snow and winter activities nearby.",
+    "heroCta": "Request New Year dates",
+    "heroCta2": "About the whole house",
+    "sections": [
+      {
+        "title": "Whole house for {maxGuests}",
+        "text": "House, cottage and camper for up to {maxGuests} guests — {newYearPrice} GEL per night from 25 Dec to 15 Jan, camper included."
+      },
+      {
+        "title": "The feast is not included",
+        "text": "The New Year feast (supra) is not included in the price — tell us your wishes in the request."
+      },
+      {
+        "title": "Winter activities",
+        "text": "Winter jeep tours, sledding, snow hikes and Goderdzi ski days — price on request."
+      },
+      {
+        "title": "Getting there",
+        "text": "In winter we bring guests up by our own 4x4 jeeps. The jeep transfer is an extra service, price on request."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does New Year at Akutsa cost?",
+        "a": "The whole house for up to {maxGuests} guests costs {newYearPrice} GEL per night from 25 Dec to 15 Jan inclusive. The camper is included."
+      },
+      {
+        "q": "Is the New Year feast included?",
+        "a": "No, the New Year feast (supra) is not included in the price."
+      },
+      {
+        "q": "How many guests fit?",
+        "a": "Up to {maxGuests} guests: {houseGuests} in the house and cottage and {camperGuests} in the camper."
+      },
+      {
+        "q": "How far is it from Batumi and Goderdzi?",
+        "a": "Akutsa is {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi ski resort — a convenient stop on the way."
+      },
+      {
+        "q": "How do we get there in winter?",
+        "a": "In winter we bring guests up by our own 4x4 jeeps (Jeep Wrangler for up to {wranglerGuests} guests, Mitsubishi Delica for {delicaGuests}). The jeep transfer is an extra service, price on request."
+      },
+      {
+        "q": "How do I book?",
+        "a": "Use the “Plan a trip” form or write to us on Telegram or WhatsApp."
+      },
+      {
+        "q": "Are pets allowed? What are the house rules?",
+        "a": "Please read our house rules (link below) and ask us before you book."
+      }
+    ],
+    "ctaTitle": "Book New Year in the mountains",
+    "ctaText": "Dates between 25 Dec and 15 Jan — tell us yours."
+  },
+  "partners": {
+    "metaTitle": "Partnerships — yoga, retreats, creators, agencies | Akutsa",
+    "metaDescription": "Let’s create together: yoga teachers, retreat organisers, bloggers, photographers, tour operators and event organisers — space, home cuisine, wine and local tours in Mountain Adjara.",
+    "keywords": "partnership Adjara, retreat venue Georgia, yoga retreat Adjara, collaboration tour operator Batumi",
+    "crumb": "Partners",
+    "title": "Let’s create together",
+    "intro": "We are looking for people and companies for friendly collaboration and partnership in Mountain Adjara, {batumiKm} km from Batumi.",
+    "heroCta": "Write to us",
+    "lookingForTitle": "Who we are looking for",
+    "lookingFor": [
+      "Yoga teachers",
+      "Retreat organisers",
+      "Bloggers and content creators",
+      "Photographers",
+      "Tour operators and agencies",
+      "Event organisers"
+    ],
+    "offersTitle": "What we offer",
+    "offers": [
+      "The space: house, cottage, camper, gazebo and yard",
+      "Home cuisine and wine",
+      "Local tours and guides",
+      "A first visit as our guest"
+    ],
+    "formTitle": "Tell us about your idea",
+    "name": "Name",
+    "role": "Who you are",
+    "role_yoga": "Yoga teacher",
+    "role_retreat": "Retreat organiser",
+    "role_blogger": "Blogger / content creator",
+    "role_photographer": "Photographer",
+    "role_agency": "Tour operator / agency",
+    "role_events": "Event organiser",
+    "role_other": "Other",
+    "idea": "Your idea",
+    "contact": "Contact",
+    "contactPlaceholder": "Phone, Telegram, Instagram or email",
+    "submit": "Send",
+    "sending": "Sending…",
+    "thanks": "Thank you! We will get back to you soon.",
+    "errorSend": "Something went wrong. Please try again or write to us on WhatsApp or Telegram.",
+    "errorRate": "Too many requests from this device. Please try again later.",
+    "error_name": "Please enter your name.",
+    "error_idea": "Please describe your idea.",
+    "error_contact": "Please leave a way to contact you."
   }
 }

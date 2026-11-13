@@ -15,6 +15,7 @@ export default function Footer() {
         { href: '/guesthouse', label: tNav('guesthouse') },
         { href: '/cottage', label: tNav('cottage') },
         { href: '/camper', label: tNav('camper') },
+        { href: '/whole-house', label: tNav('wholeHouse') },
         { href: '/house-rules', label: tNav('houseRules') },
         { href: '/book', label: tNav('checkAvailability') }
       ]
@@ -23,6 +24,9 @@ export default function Footer() {
       title: tNav('explore'),
       links: [
         { href: '/tours', label: tNav('tours') },
+        { href: '/winter', label: tNav('winterHub') },
+        { href: '/goderdzi', label: tNav('goderdzi') },
+        { href: '/new-year', label: tNav('newYear') },
         { href: '/services', label: tNav('services') },
         { href: '/menu', label: tNav('menu') },
         { href: '/yoga-retreat', label: tNav('yogaRetreat') },
@@ -35,7 +39,9 @@ export default function Footer() {
       title: t('quickLinks'),
       links: [
         { href: '/', label: tNav('home') },
+        { href: '/plan', label: tNav('planTrip') },
         { href: '/tour-planner', label: tNav('tourPlanner') },
+        { href: '/partners', label: tNav('partners') },
         { href: '/contact', label: tNav('contact') },
         { href: '/faq', label: tNav('faq') }
       ]
