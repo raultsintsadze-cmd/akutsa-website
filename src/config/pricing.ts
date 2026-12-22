@@ -4,15 +4,16 @@
 export const BATUMI_TO_AKUTSA_KM = 40;
 export const AKUTSA_TO_GODERDZI_KM = 50;
 
-// Whole house = guest house + cottage + camper.
+// Whole house = 4 guest house rooms + cottage + terrace.
 export const WHOLE_HOUSE = {
-  maxGuests: 12,
-  houseAndCottageGuests: 10,
-  camperGuests: 2,
+  maxGuests: 10,
+  guesthouseRooms: 4,
   currency: 'GEL',
-  // Per night; the camper is included in both prices.
+  // Per night.
   regularPricePerNight: 500,
-  newYearPricePerNight: 800,
+  // New Year discount: shown as the old price crossed out, then the new one.
+  newYearPricePerNight: 600,
+  newYearOldPricePerNight: 800,
   // The New Year feast (supra) is not included.
   supraIncluded: false
 } as const;

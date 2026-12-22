@@ -13,5 +13,5 @@ export type PlanStay = (typeof PLAN_STAY)[number];
 export type PlanChannel = (typeof PLAN_CHANNEL)[number];
 export type PartnerRole = (typeof PARTNER_ROLES)[number];
 
-// Above this many guests the wizard shows a note (whole house sleeps 12).
-export const PLAN_GUEST_NOTE_ABOVE = 12;
+// Above this many guests the wizard shows a note (the whole house sleeps up to 10, see src/config/pricing.ts).
+export const PLAN_GUEST_NOTE_ABOVE = 10;

@@ -31,7 +31,7 @@
     "winterHub": "Winter in Adjara",
     "goderdzi": "Goderdzi ski resort",
     "newYear": "New Year",
-    "wholeHouse": "Whole house (up to 12)",
+    "wholeHouse": "Whole house (up to 10)",
     "planTrip": "Plan a trip",
     "planTripTitle": "Want to combine this with other activities and a stay?",
     "partners": "Partners"
@@ -852,7 +852,7 @@
     "flexible": "My dates are flexible",
     "adults": "Adults",
     "children": "Children",
-    "bigGroupNote": "More than 12 guests: the whole house sleeps up to 12. Send the request anyway — we will suggest options for a larger group.",
+    "bigGroupNote": "More than 10 guests: the whole house sleeps up to 10. Send the request anyway — we will suggest options for a larger group.",
     "transportLabel": "Transport",
     "transport_batumi-pickup": "Pickup from Batumi",
     "transport_airport-pickup": "Pickup from Kutaisi / Tbilisi airport",
@@ -901,11 +901,15 @@
     "addToPlan": "Add to my plan →",
     "bannerLabel": "Season",
     "bannerNewYearTitle": "New Year in the mountains & winter in Adjara",
-    "bannerNewYearText": "The whole house for up to 12 guests, 25 Dec – 15 Jan. Jeep tours, sledding and Goderdzi ski days.",
+    "bannerNewYearText": "The whole house for up to {maxGuests} guests, 25 Dec – 15 Jan. Jeep tours, sledding and Goderdzi ski days.",
     "bannerNewYearCta": "New Year",
     "bannerWinterTitle": "Winter in Mountain Adjara",
     "bannerWinterText": "Jeep tours, sledding, snow hikes and Goderdzi ski days — with a warm house to come back to.",
-    "bannerWinterCta": "Winter"
+    "bannerWinterCta": "Winter",
+    "newYearDiscount": "New Year discount",
+    "oldPrice": "Old price",
+    "newPrice": "New price",
+    "perNight": "night"
   },
   "winter": {
     "metaTitle": "Winter in Mountain Adjara — jeep tours, sledding, Goderdzi | Akutsa",
@@ -961,7 +965,7 @@
       },
       {
         "title": "For groups",
-        "text": "Rent the whole house — house, cottage and camper — for up to {maxGuests} guests."
+        "text": "Rent the whole house — {rooms} guest house rooms, the cottage and the terrace — for up to {maxGuests} guests."
       }
     ],
     "faq": [
@@ -975,11 +979,11 @@
       },
       {
         "q": "How many guests can stay?",
-        "a": "The whole house — house, cottage and camper — sleeps up to {maxGuests} guests: {houseGuests} in the house and cottage and {camperGuests} in the camper."
+        "a": "The whole house — {rooms} guest house rooms, the cottage and the terrace — sleeps up to {maxGuests} guests."
       },
       {
         "q": "What is included in the whole-house price?",
-        "a": "{price} GEL per night on regular days and {newYearPrice} GEL per night from 25 Dec to 15 Jan, camper included. The jeep transfer and the New Year feast (supra) are not included."
+        "a": "{price} GEL per night on regular days. From 25 Dec to 15 Jan there is a New Year discount: {newYearPrice} GEL per night instead of {newYearOldPrice} GEL. The jeep transfer (price on request) and the New Year feast (supra) are not included."
       },
       {
         "q": "Are ski days and other winter activities included?",
@@ -998,29 +1002,24 @@
     "ctaText": "Tell us your dates and group — we will suggest the transfer and the stay."
   },
   "wholeHouse": {
-    "metaTitle": "Rent the whole house for your group near Batumi — up to 12 guests | Akutsa",
-    "metaDescription": "Rent a house for a group near Batumi: house, cottage and camper for up to 12 guests, {price} GEL per night ({newYearPrice} GEL in the New Year period). {batumiKm} km from Batumi.",
+    "metaTitle": "Rent the whole house for your group near Batumi — up to 10 guests | Akutsa",
+    "metaDescription": "Rent a house for a group near Batumi: {rooms} guest house rooms, cottage and terrace for up to {maxGuests} guests, {price} GEL per night. New Year discount: {newYearPrice} GEL instead of {newYearOldPrice} GEL.",
     "keywords": "rent a house for a group near Batumi, whole house rental Adjara, house in the mountains of Adjara, company retreat Georgia",
     "crumb": "Whole house",
-    "title": "Rent the whole house for your group (up to 12 guests)",
-    "intro": "House, cottage and camper together — the whole place is yours. {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi.",
+    "title": "Rent the whole house for your group (up to 10 guests)",
+    "intro": "{rooms} guest house rooms, the cottage and the terrace — the whole place is yours. {batumiKm} km from Batumi and {goderdziKm} km from Goderdzi.",
     "heroCta": "Request the whole house",
     "heroCta2": "New Year",
     "pricesTitle": "Prices",
     "priceRegular": "Regular days",
     "priceNewYear": "New Year period (25 Dec – 15 Jan)",
     "perNight": "night",
-    "priceNote": "The camper is included. Up to {maxGuests} guests: {houseGuests} in the house and cottage, {camperGuests} in the camper.",
+    "priceNote": "Up to {maxGuests} guests. The jeep transfer (price on request) and the New Year feast (supra) are not included.",
     "includedTitle": "What’s included",
     "included": [
-      "Guest house",
+      "{rooms} guest house rooms",
       "Cottage",
-      "Camper",
-      "Gazebo",
-      "Terrace",
-      "Yard",
-      "Kitchen",
-      "Mountain views"
+      "Terrace"
     ],
     "audienceTitle": "Who it’s for",
     "audience": [
@@ -1034,15 +1033,15 @@
     "faq": [
       {
         "q": "How many guests fit?",
-        "a": "Up to {maxGuests} guests: {houseGuests} in the house and cottage and {camperGuests} in the camper."
+        "a": "Up to {maxGuests} guests in {rooms} guest house rooms and the cottage."
       },
       {
         "q": "How much does the whole house cost?",
-        "a": "{price} GEL per night on regular days and {newYearPrice} GEL per night from 25 Dec to 15 Jan inclusive. The camper is included."
+        "a": "{price} GEL per night on regular days. From 25 Dec to 15 Jan inclusive there is a New Year discount: {newYearPrice} GEL per night instead of {newYearOldPrice} GEL."
       },
       {
         "q": "What is included in the price?",
-        "a": "The guest house, cottage, camper, gazebo, terrace, yard and kitchen. The New Year feast (supra), the jeep transfer and tours are not included."
+        "a": "{rooms} guest house rooms, the cottage and the terrace. The New Year feast (supra), the jeep transfer (price on request) and tours are not included."
       },
       {
         "q": "How far is it from Batumi and Goderdzi?",
@@ -1066,7 +1065,7 @@
   },
   "newYear": {
     "metaTitle": "New Year in the mountains of Adjara (25 Dec – 15 Jan) | Akutsa",
-    "metaDescription": "New Year in Georgia mountains: the whole house for up to 12 guests at {newYearPrice} GEL per night, 25 Dec – 15 Jan. {batumiKm} km from Batumi. Winter tours on request.",
+    "metaDescription": "New Year in Georgia mountains: the whole house for up to {maxGuests} guests — New Year discount, {newYearPrice} GEL instead of {newYearOldPrice} GEL per night, 25 Dec – 15 Jan. {batumiKm} km from Batumi.",
     "keywords": "New Year in Georgia mountains, New Year house near Batumi, New Year in Adjara, rent a house for New Year",
     "crumb": "New Year",
     "title": "New Year in the mountains of Adjara (25 Dec – 15 Jan)",
@@ -1076,7 +1075,7 @@
     "sections": [
       {
         "title": "Whole house for {maxGuests}",
-        "text": "House, cottage and camper for up to {maxGuests} guests — {newYearPrice} GEL per night from 25 Dec to 15 Jan, camper included."
+        "text": "{rooms} guest house rooms, the cottage and the terrace for up to {maxGuests} guests — New Year discount: {newYearPrice} GEL per night instead of {newYearOldPrice} GEL, 25 Dec – 15 Jan."
       },
       {
         "title": "The feast is not included",
@@ -1094,7 +1093,7 @@
     "faq": [
       {
         "q": "What does New Year at Akutsa cost?",
-        "a": "The whole house for up to {maxGuests} guests costs {newYearPrice} GEL per night from 25 Dec to 15 Jan inclusive. The camper is included."
+        "a": "From 25 Dec to 15 Jan inclusive the whole house for up to {maxGuests} guests costs {newYearPrice} GEL per night instead of {newYearOldPrice} GEL — our New Year discount."
       },
       {
         "q": "Is the New Year feast included?",
@@ -1102,7 +1101,7 @@
       },
       {
         "q": "How many guests fit?",
-        "a": "Up to {maxGuests} guests: {houseGuests} in the house and cottage and {camperGuests} in the camper."
+        "a": "Up to {maxGuests} guests in {rooms} guest house rooms and the cottage."
       },
       {
         "q": "How far is it from Batumi and Goderdzi?",
@@ -1122,7 +1121,9 @@
       }
     ],
     "ctaTitle": "Book New Year in the mountains",
-    "ctaText": "Dates between 25 Dec and 15 Jan — tell us yours."
+    "ctaText": "Dates between 25 Dec and 15 Jan — tell us yours.",
+    "priceTitle": "Whole house for up to {maxGuests} guests, 25 Dec – 15 Jan",
+    "priceNote": "{rooms} guest house rooms, the cottage and the terrace. The New Year feast (supra) is not included; the jeep transfer is extra (price on request)."
   },
   "partners": {
     "metaTitle": "Partnerships — yoga, retreats, creators, agencies | Akutsa",

@@ -19,10 +19,10 @@ export const FACTS: Record<string, string | number> = {
   batumiKm: BATUMI_TO_AKUTSA_KM,
   goderdziKm: AKUTSA_TO_GODERDZI_KM,
   maxGuests: WHOLE_HOUSE.maxGuests,
-  houseGuests: WHOLE_HOUSE.houseAndCottageGuests,
-  camperGuests: WHOLE_HOUSE.camperGuests,
+  rooms: WHOLE_HOUSE.guesthouseRooms,
   price: WHOLE_HOUSE.regularPricePerNight,
   newYearPrice: WHOLE_HOUSE.newYearPricePerNight,
+  newYearOldPrice: WHOLE_HOUSE.newYearOldPricePerNight,
   wranglerGuests: VEHICLES.wrangler.maxGuests,
   delicaGuests: `${VEHICLES.delica.minGuests}–${VEHICLES.delica.maxGuests}`
 };
@@ -63,15 +63,20 @@ export async function landingMetadata(locale: Locale, ns: LandingNamespace, path
   });
 }
 
-// Lodging offer for the whole house; `newYear` = the 25 Dec – 15 Jan price.
+// Lodging offer for the whole house; `newYear` = the 25 Dec – 15 Jan (discounted) price.
 function lodgingJsonLd(locale: Locale, path: string, name: string, newYear: boolean) {
-  const offer = (price: number, description: string) => ({
+  const offer = (price: number, description: string, listPrice?: number) => ({
     '@type': 'Offer',
     price,
     priceCurrency: WHOLE_HOUSE.currency,
     description,
     url: `${SITE_URL}/${locale}${path}`,
-    priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: WHOLE_HOUSE.currency, unitText: 'night' }
+    priceSpecification: [
+      { '@type': 'UnitPriceSpecification', price, priceCurrency: WHOLE_HOUSE.currency, unitText: 'night' },
+      ...(listPrice
+        ? [{ '@type': 'UnitPriceSpecification', priceType: 'https://schema.org/ListPrice', price: listPrice, priceCurrency: WHOLE_HOUSE.currency, unitText: 'night' }]
+        : [])
+    ]
   });
   return {
     '@context': 'https://schema.org',
@@ -82,7 +87,11 @@ function lodgingJsonLd(locale: Locale, path: string, name: string, newYear: bool
     address: { '@type': 'PostalAddress', streetAddress: 'Sofel Akutsa', addressLocality: 'Keda', addressRegion: 'Adjara', addressCountry: 'GE' },
     makesOffer: [
       ...(newYear ? [] : [offer(WHOLE_HOUSE.regularPricePerNight, `${name}: up to ${WHOLE_HOUSE.maxGuests} guests, per night`)]),
-      offer(WHOLE_HOUSE.newYearPricePerNight, `${name}: up to ${WHOLE_HOUSE.maxGuests} guests, per night, 25 Dec – 15 Jan`)
+      offer(
+        WHOLE_HOUSE.newYearPricePerNight,
+        `${name}: up to ${WHOLE_HOUSE.maxGuests} guests, per night, 25 Dec – 15 Jan (New Year discount)`,
+        WHOLE_HOUSE.newYearOldPricePerNight
+      )
     ]
   };
 }

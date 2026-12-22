@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import Section from '@/components/ui/Section';
 import LandingPage, { fill, landingMetadata } from '@/components/sections/winter/LandingPage';
 import { WHOLE_HOUSE } from '@/config/pricing';
+import NewYearPrice from '@/components/sections/winter/NewYearPrice';
 import type { Locale } from '@/i18n/config';
 
 export function generateMetadata({ params: { locale } }: { params: { locale: Locale } }): Promise<Metadata> {
@@ -13,10 +14,6 @@ export default async function WholeHousePage({ params: { locale } }: { params: {
   const t = await getTranslations({ locale, namespace: 'wholeHouse' });
   const included = t.raw('included') as string[];
   const audience = t.raw('audience') as string[];
-  const prices = [
-    { label: t('priceRegular'), value: WHOLE_HOUSE.regularPricePerNight },
-    { label: t('priceNewYear'), value: WHOLE_HOUSE.newYearPricePerNight }
-  ];
 
   return (
     <LandingPage
@@ -32,14 +29,18 @@ export default async function WholeHousePage({ params: { locale } }: { params: {
           <div className="rounded-card bg-forest text-cream p-6">
             <h2 className="font-serif text-xl font-semibold">{t('pricesTitle')}</h2>
             <dl className="mt-4 grid gap-3">
-              {prices.map((p) => (
-                <div key={p.label}>
-                  <dt className="text-sm text-cream/75">{p.label}</dt>
-                  <dd className="text-2xl font-semibold text-gold">
-                    {p.value} {WHOLE_HOUSE.currency} <span className="text-sm font-normal text-cream/75">/ {t('perNight')}</span>
-                  </dd>
-                </div>
-              ))}
+              <div>
+                <dt className="text-sm text-cream/75">{t('priceRegular')}</dt>
+                <dd className="text-2xl font-semibold text-gold">
+                  {WHOLE_HOUSE.regularPricePerNight} {WHOLE_HOUSE.currency} <span className="text-sm font-normal text-cream/75">/ {t('perNight')}</span>
+                </dd>
+              </div>
+              <div>
+                <dt className="text-sm text-cream/75">{t('priceNewYear')}</dt>
+                <dd className="mt-1">
+                  <NewYearPrice locale={locale} onDark />
+                </dd>
+              </div>
             </dl>
             <p className="mt-4 text-sm text-cream/80">{fill(t.raw('priceNote') as string)}</p>
           </div>
