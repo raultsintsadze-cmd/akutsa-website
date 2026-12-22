@@ -10,6 +10,7 @@ import { pageMetadata } from '@/lib/seo';
 import { getTours } from '@/lib/tours/catalog';
 import { jsonLdScript, touristTrip } from '@/lib/tours/jsonld';
 import { SITE_URL } from '@/lib/constants';
+import { todayInTbilisi } from '@/lib/booking/dates';
 import type { Locale } from '@/i18n/config';
 
 export const revalidate = 1800;
@@ -23,6 +24,7 @@ export default async function ToursPage({ params: { locale } }: { params: { loca
   const [t, tours] = await Promise.all([getTranslations({ locale, namespace: 'tours' }), getTours()]);
   const faq = [1, 2, 3, 4].map((n) => ({ q: t(`faq${n}q`), a: t(`faq${n}a`) }));
 
+  const today = todayInTbilisi(); // computed on the server, passed to client cards
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -45,7 +47,7 @@ export default async function ToursPage({ params: { locale } }: { params: { loca
         <SectionHeading as="h1" title={t('title')} subtitle={t('subtitle')} />
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {tours.map((tour) => (
-            <TourCard key={tour.slug} tour={tour} />
+            <TourCard key={tour.slug} tour={tour} today={today} />
           ))}
         </div>
       </Section>

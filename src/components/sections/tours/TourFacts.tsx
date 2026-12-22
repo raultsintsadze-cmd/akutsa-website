@@ -3,12 +3,20 @@
 import { useLocale, useTranslations } from 'next-intl';
 import type { Tour } from '@/lib/tours/types';
 import { MONTHS } from '@/lib/tours/types';
-import { todayInTbilisi } from '@/lib/booking/dates';
+import type { DateStr } from '@/lib/booking/dates';
 import { isInSeason } from '@/lib/tours/schedule';
 
+// Fixed tables, not Intl: browsers ship different ICU data than Node (Chrome has no
+// Georgian month names), so Intl output differed between server and client → hydration error.
+const MONTH_SHORT: Record<string, string[]> = {
+  ka: ['იან', 'თებ', 'მარ', 'აპრ', 'მაი', 'ივნ', 'ივლ', 'აგვ', 'სექ', 'ოქტ', 'ნოე', 'დეკ'],
+  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  ru: ['янв.', 'февр.', 'мар.', 'апр.', 'мая', 'июн.', 'июл.', 'авг.', 'сент.', 'окт.', 'нояб.', 'дек.'],
+};
+
 export function monthNames(tour: Tour, locale: string): string {
-  const fmt = new Intl.DateTimeFormat(locale === 'ka' ? 'ka-GE' : locale === 'ru' ? 'ru-RU' : 'en-GB', { month: 'short', timeZone: 'UTC' });
-  return tour.seasonMonths.map((m) => fmt.format(new Date(Date.UTC(2026, MONTHS.indexOf(m), 1)))).join(', ');
+  const names = MONTH_SHORT[locale] ?? MONTH_SHORT.en;
+  return tour.seasonMonths.map((m) => names[MONTHS.indexOf(m)]).join(', ');
 }
 
 export function usePriceLabel() {
@@ -32,12 +40,13 @@ export function useDurationLabel() {
 }
 
 // Badges + price line used on cards and detail pages.
-export default function TourFacts({ tour }: { tour: Tour }) {
+// `today` comes from the server so the in/out-of-season badge matches the server HTML.
+export default function TourFacts({ tour, today }: { tour: Tour; today: DateStr }) {
   const t = useTranslations('tours');
   const locale = useLocale();
   const price = usePriceLabel()(tour);
   const duration = useDurationLabel()(tour);
-  const inSeasonNow = isInSeason(tour, todayInTbilisi());
+  const inSeasonNow = isInSeason(tour, today);
   return (
     <div className="flex flex-wrap items-center gap-2 text-xs">
       {tour.dayType === 'Full day' && (

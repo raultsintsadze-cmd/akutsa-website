@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { clsx } from 'clsx';
 import { Link } from '@/i18n/navigation';
-import { todayInTbilisi } from '@/lib/booking/dates';
+import type { DateStr } from '@/lib/booking/dates';
 import { isInSeason } from '@/lib/tours/schedule';
 import type { Tour } from '@/lib/tours/types';
 import type { Locale } from '@/i18n/config';
@@ -33,10 +33,10 @@ export function AddToTripButton({ tour, className }: { tour: Tour; className?: s
   );
 }
 
-export default function TourCard({ tour }: { tour: Tour }) {
+export default function TourCard({ tour, today }: { tour: Tour; today: DateStr }) {
   const t = useTranslations('tours');
   const locale = useLocale() as Locale;
-  const offSeason = !isInSeason(tour, todayInTbilisi());
+  const offSeason = !isInSeason(tour, today);
   return (
     <article
       data-tour={tour.slug}
@@ -66,7 +66,7 @@ export default function TourCard({ tour }: { tour: Tour }) {
         </h2>
         <p className="mt-2 text-sm text-forest/70 leading-relaxed flex-1">{tour.description[locale]}</p>
         <div className="mt-4">
-          <TourFacts tour={tour} />
+          <TourFacts tour={tour} today={today} />
         </div>
         <div className="mt-4 flex items-center gap-3">
           <AddToTripButton tour={tour} />

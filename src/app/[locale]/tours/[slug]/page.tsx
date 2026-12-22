@@ -78,7 +78,7 @@ export default async function TourPage({ params: { locale, slug } }: { params: {
             <div className="p-6 md:p-8">
               <h1 className="font-serif text-3xl md:text-4xl text-forest font-semibold">{tour.name[locale]}</h1>
               <div className="mt-4">
-                <TourFacts tour={tour} />
+                <TourFacts tour={tour} today={todayInTbilisi()} />
               </div>
               {tour.description[locale] && <p className="mt-5 text-forest/80 leading-relaxed">{tour.description[locale]}</p>}
               <dl className="mt-6 grid gap-3 text-sm">
